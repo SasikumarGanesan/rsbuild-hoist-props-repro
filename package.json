@@ -4,6 +4,9 @@
   "scripts": {
     "build": "rsbuild build"
   },
+  "engines": {
+    "node": ">=20"
+  },
   "devDependencies": {
     "@rsbuild/core": "2.3.10"
   }
